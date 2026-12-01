@@ -27,10 +27,16 @@ const services = [
     images: ["assets/presentation/1.jpg", "assets/presentation/2.jpg", "assets/presentation/3.jpg"]
   },
   {
-    category: "Branding", name: "3D Product Videos", price: "GHS800",
+    category: "Video", name: "3D Product Videos", price: "GHS800",
     desc: "Polished 3D animated videos that show off your product.",
     includes: ["Custom 3D product animation", "Ready for social media and ads", "HD video file delivered"],
     images: ["assets/3d-video/1.jpg", "assets/3d-video/2.jpg", "assets/3d-video/3.jpg"]
+  },
+    {
+    category: "Video", name: "Motion Graphics", price: "GHS600",
+    desc: "Animated graphics that bring your brand, message or product to life.",
+    includes: ["Logo animations, promo clips or explainers", "Sized for social media and ads", "HD video file with sound sync"],
+    images: ["assets/motion-graphics/1.jpg", "assets/motion-graphics/2.jpg"]
   },
   {
     category: "Print", name: "Flyer Design", price: "GHS150",
