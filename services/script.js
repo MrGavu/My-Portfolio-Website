@@ -24,7 +24,7 @@ const services = [
     category: "Branding", name: "Custom Presentation Design", price: "GHS400",
     desc: "Clean, professional slide decks for pitches, reports and talks.",
     includes: ["Custom slide layouts", "Consistent with your brand", "Editable PowerPoint or Google Slides file"],
-    images: ["assets/presentation/1.jpg", "assets/presentation/2.jpg", "assets/presentation/3.jpg"]
+    images: ["assets/presentation-1.jpg", "assets/presentation/2.jpg", "assets/presentation/3.jpg"]
   },
   {
     category: "Video", name: "3D Product Videos", price: "GHS800",
